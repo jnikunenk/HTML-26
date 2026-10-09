@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS - Osa 15</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>CSS - Osa 15</h1>
+    <h2>Harjoitus 1</h2>
+    <button class="primary">Primary</button>
+    <button class="secondary">Secondary</button>
+    <h2>Harjoitus 2</h2>
+    <form>
+        <fieldset>
+            <legend>Lomakekortti</legend>
+            <div>
+                <label for="name">Nimi</label>
+                <input type="text" name="name" id="name" placeholder="Matti Meikäläinen" required>
+            </div>
+            <div>
+                <label for="email">Sähköposti</label>
+                <input type="email" name="email" id="email" placeholder="matti.meikalainen@esimerkki.fi" required>
+            </div>
+            <div>
+                <label for="checkbox">Valintaruutu</label>
+                <input type="checkbox" name="checkbox" id="checkbox">
+                <label for="disabled-checkbox">Disabled valintaruutu</label>
+                <input type="checkbox" name="disabled-checkbox" id="disabled-checkbox" disabled>
+            </div>
+            <div>
+                <input type="button" name="submit" id="submit" class="primary" value="Lähetä">
+                <input type="button" name="other" id="other" class="secondary" value="Tee jotain muuta">
+            </div>
+        </fieldset>
+    </form>
+</body>
+</html>

@@ -1,0 +1,64 @@
+button:hover {
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+}
+
+input[type="button"]:hover {
+    cursor: pointer;
+}
+
+.primary {
+    background-color: #333;
+    color: #eee;
+}
+
+.primary:hover {
+    background-color: #5a5a5a;
+}
+
+.primary:active {
+    background-color: #737373;
+}
+
+.primary:focus-visible {
+    border: 1px solid #fff;
+    outline: 1px solid #323232;
+}
+
+.secondary {
+    background-color: #fff;
+}
+
+.secondary:hover {
+    background-color: #eee;
+}
+
+.secondary:focus-visible {
+    border: 1px solid #323232;
+    outline: 1px solid #fff;
+}
+
+fieldset {
+    border-radius: 12px;
+}
+
+input:required {
+    border-left: 4px solid #8b5cf6;
+}
+input:valid { border-color: #6ee7a9; }
+input:invalid { border-color: #f87171; }
+
+input[type="checkbox"]:checked  {
+    color: #6ee7a9;
+}
+
+input[type="checkbox"]:disabled  {
+    color: #ccc;
+}
+
+input:disabled {
+    cursor: not-allowed;
+}
