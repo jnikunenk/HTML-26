@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interaktiivinen tuotelista</title>
+    <script src="interaktiivinen-tuotelista.js" defer></script>
+</head>
+<body>
+    <button id="show-create-product">Luo tuote</button>
+    <form action="" id="create-product" hidden>
+        <fieldset>
+            <legend>Luo tuote</legend>
+            <label>Nimi<input type="text" name="name" id=""></label>
+            <label>Hinta<input type="text" name="price" id=""></label>
+
+            <input type="submit" value="Luo">
+        </fieldset>
+    </form>
+
+    <div id="status" hidden>
+        <p id="status-message"></p>
+        <button id="status-hide">Sulje</button>
+    </div>
+
+    <label>Suodatin <input type="search" name="filter" id="product-filter"></label>
+
+    <ul id="products">
+    </ul>
+</body>
+</html>
